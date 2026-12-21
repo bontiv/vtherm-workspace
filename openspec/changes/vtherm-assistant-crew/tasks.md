@@ -26,5 +26,5 @@
 
 ## 5. Tuning (milestone 5)
 
-- [ ] 5.1 Save the corrections learned so far as rules. Verify: a rule applies in all three Bots.
+- [x] 5.1 Save the corrections learned so far as rules. Verify: a rule applies in all three Bots.
 - [ ] 5.2 Measure the cost per Bot over two weeks. Verify: a cost report exists.
