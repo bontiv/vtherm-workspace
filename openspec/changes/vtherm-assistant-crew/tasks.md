@@ -4,7 +4,7 @@
 
 - [x] 1.1 Upgrade `gh` to 2.48 or newer (already 2.108). Verify: `gh --version` and `gh api --paginate --slurp /user` succeed.
 - [x] 1.2 Add the `workflow` scope with `gh auth refresh -s workflow`. Verify: `gh auth status` lists `workflow`.
-- [ ] 1.3 Approve `githubCli` grants for Issue Radar and Code Review Sage in Kiro Crew Apps. Verify: no grant is pending.
+- [x] 1.3 Approve `githubCli` grants for Issue Radar and Code Review Sage in Kiro Crew Apps. Verify: no grant is pending.
 - [x] 1.4 Create `~/Repos/vtherm/` and clone each `bontiv/vtherm*` repository. Verify: `git status` is clean in each clone.
 
 ## 2. Review Bot (milestone 1)
