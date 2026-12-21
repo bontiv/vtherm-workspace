@@ -20,9 +20,9 @@
 
 ## 4. Dev Bot (milestone 4)
 
-- [ ] 4.1 Define the ready label and the issue to change flow. Verify: documented in this repository's README.
-- [ ] 4.2 Run the flow on one small issue. Verify: OpenSpec change, branch, draft PR in English, label on the issue.
-- [ ] 4.3 Check worktree cleanup. Verify: no worktree is left after the push.
+- [x] 4.1 Define the ready label and the issue to change flow. Verify: documented in this repository's README.
+- [x] 4.2 Run the flow on one small issue. Verify: OpenSpec change, branch, draft PR in English, label on the issue.
+- [x] 4.3 Check worktree cleanup. Verify: no worktree is left after the push.
 
 ## 5. Tuning (milestone 5)
 
