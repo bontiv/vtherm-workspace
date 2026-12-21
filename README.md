@@ -186,7 +186,7 @@ that is not pushed: nobody else can fetch it.
 
 ## Assistant Crew (Kiro Crew)
 
-A Kiro Crew with three Bots helps on the `bontiv/vtherm*` repositories. The plan is the OpenSpec change `openspec/changes/vtherm-assistant-crew/`.
+A Kiro Crew with three Bots helps on the `bontiv/vtherm*` repositories. The plan is the OpenSpec change `openspec/changes/archive/2026-12-21-vtherm-assistant-crew/`.
 
 | Bot | Job | Rights |
 | --- | --- | --- |
