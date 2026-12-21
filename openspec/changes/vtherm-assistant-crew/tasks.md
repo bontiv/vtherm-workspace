@@ -14,7 +14,7 @@
 
 ## 3. Triage Bot (milestones 2 and 3)
 
-- [ ] 3.1 Create the type labels on each personal repository. Verify: labels visible with `gh label list`.
+- [x] 3.1 Create the type labels on each personal repository. Verify: labels visible with `gh label list`.
 - [ ] 3.2 Add a daily Issue Radar run on personal repositories. Verify: a new test issue is labelled within one day.
 - [ ] 3.3 Add read-only watching of `jmcollin78/versatile_thermostat` with a weekly report. Verify: a report arrives and no write call appears in the GitHub log.
 
