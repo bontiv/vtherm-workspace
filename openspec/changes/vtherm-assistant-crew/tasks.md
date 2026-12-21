@@ -9,8 +9,8 @@
 
 ## 2. Review Bot (milestone 1)
 
-- [ ] 2.1 Connect Code Review Sage to the personal `vtherm*` repositories, harness `kas`. Verify: no "cannot verify draft review" error.
-- [ ] 2.2 Review three real PRs. Verify: three draft reviews exist and nothing is posted.
+- [x] 2.1 Connect Code Review Sage to the personal `vtherm*` repositories, harness `kas`. Verify: no "cannot verify draft review" error.
+- [x] 2.2 Review three real PRs. Verify: three draft reviews exist and nothing is posted.
 
 ## 3. Triage Bot (milestones 2 and 3)
 
