@@ -205,3 +205,23 @@ A scheduled job opens an issue for a failed CI run, with the cause and a propose
   in the project, and expect a large diff.
 - The pip and npm caches, and the `node_modules` volumes, are Docker volumes: remove them with `docker volume ls` and
   `docker volume rm` if you need a clean state.
+
+## Assistant Crew (Kiro Crew)
+
+A Kiro Crew with three Bots helps on the `bontiv/vtherm*` repositories. The plan is the OpenSpec change `openspec/changes/archive/2026-12-21-vtherm-assistant-crew/`.
+
+| Bot | Job | Rights |
+| --- | --- | --- |
+| Triage | Labels new issues, drafts replies, weekly read-only report on `jmcollin78/versatile_thermostat` | Labels on `bontiv/*` only |
+| Review | Draft reviews of pull requests (Code Review Sage) | Drafts only, never posted |
+| Dev | Issue to OpenSpec change to branch to draft pull request | Never merges |
+
+### From issue to draft pull request
+
+1. The owner adds the label `ready` to an issue.
+2. The Dev Bot writes an OpenSpec change (`openspec/changes/<name>/`) and stops for review.
+3. After the owner's go, the Dev Bot implements the tasks in its own git worktree, on a new branch `feat/<issue>-<name>`.
+4. It opens a **draft** pull request in English that links the issue, and removes its worktree.
+5. The owner reviews and merges.
+
+Labels used by the Bots: `triaged`, `needs-info`, `ready`, plus `bug`, `enhancement`, `question`, `documentation` and `duplicate`. Local clones live in `~/Repos/vtherm/` and are never edited: work happens in worktrees.
